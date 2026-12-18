@@ -1,0 +1,9 @@
+{
+  "protectedBranches": [
+    "main",
+    "master",
+    "production",
+    "release/*"
+  ],
+  "rules": {}
+}
