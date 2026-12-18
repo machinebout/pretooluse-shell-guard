@@ -38,6 +38,21 @@ The plugin runs the same script with the built-in defaults. The plugin folder an
 `claude plugin validate --strict`, and the plugin was run in a live session (see "What was tested"). To change rules or the
 protected branches, use the copy install below (a plugin's folder is replaced on every update).
 
+## Install as a mod (a real question with buttons)
+
+On Claude Code 2.1.287 or later the same rules also ship as a **mod**, a plugin whose handler runs inside Claude
+Code. A risky command gets a question with two buttons, Run it and Refuse; a dangerous one is refused outright.
+
+```
+/plugin marketplace add machinebout/pretooluse-shell-guard
+/plugin install shell-guard-mod@machinebout-guard
+```
+
+A mod runs with your permissions, so check what it reaches first: `claude plugin validate ./mod` lists one hook
+(`tool.call` on Bash and PowerShell) and one call (`$.ui.ask`, the question). It starts no process, reads no file
+and makes no network request. Details, differences from the command hook and its tests: [mod/README.md](mod/README.md).
+Install the mod or the plugin above, not both.
+
 ## Install by copying
 
 1. Copy the `hooks/` folder of this repository to `.claude/hooks/` in your project.
@@ -115,6 +130,10 @@ answers `allow`.
   `git push --force origin main` was refused before it ran and the model received the rule's message. One deny
   rule was exercised that way, not all of them, and the `/plugin` install lines were not run in that test, so
   step 4 of the install is still your check.
+- The mod (`mod/`): 8 tests pass in `claude plugin test` (all 144 table commands through its real hook), and it
+  was run in the same kind of live headless session: the force push was refused, and `git reset --hard HEAD` was
+  refused because a headless run has nobody to answer the question. The question's buttons were not seen on
+  screen in a live session. Full list in [mod/README.md](mod/README.md).
 - A bare `git push` on a protected branch is detected by asking git for the current branch. That lookup was tested
   with the branch name supplied, not against a real git installation.
 - Not run on macOS or Linux. The script uses only Node's standard library; run the test file once on your machine.

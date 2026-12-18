@@ -1,0 +1,20 @@
+{
+  "name": "shell-guard-mod",
+  "displayName": "Shell Guard Mod",
+  "version": "1.0.0",
+  "description": "Shell guard as a mod: refuses dangerous Bash and PowerShell commands and shows a real Run it / Refuse question for risky ones (20 rules), reading through /bin/rm, sudo, bash -c, cmd /c, git -C. Starts no process, reads no file, makes no network call.",
+  "author": {
+    "name": "Machine Bout",
+    "url": "https://machinebout.github.io/"
+  },
+  "homepage": "https://github.com/machinebout/pretooluse-shell-guard",
+  "repository": "https://github.com/machinebout/pretooluse-shell-guard",
+  "license": "MIT",
+  "keywords": [
+    "mod",
+    "hooks",
+    "guardrails",
+    "security",
+    "shell"
+  ]
+}

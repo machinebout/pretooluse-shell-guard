@@ -9,6 +9,11 @@
       "name": "shell-guard",
       "source": "./plugin",
       "description": "Denies or asks before dangerous shell commands (recursive deletes of root or home, force pushes, destructive SQL, a download piped into a shell and more), including the forms permission rules do not match: /bin/rm, bash -c, git -C."
+    },
+    {
+      "name": "shell-guard-mod",
+      "source": "./mod",
+      "description": "The same 20 rules as a mod: dangerous shell commands are refused, risky ones get a Run it / Refuse question. Its only mods API call is the question; it starts no process and reads no file."
     }
   ]
 }
