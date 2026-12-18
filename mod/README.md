@@ -84,7 +84,7 @@ inside (`python cleanup.py`, `make clean`) is not seen.
 
 - For teams: [Claude Code Team Guardrails](https://machinebout.github.io/claude-code-team-guardrails/) adds three
   more hooks (secret files, protected paths, an audit log), settings presets for six stacks, managed settings
-  templates, a CI workflow, review checklists and a policy template (US$19).
+  templates, a CI workflow, review checklists, a policy template and a managed policy for mods with a tested policy mod (US$19).
 - [Command guard tester](https://machinebout.github.io/claude-code-command-guard-tester/): paste commands in your
   browser and see which rule would stop each one.
 

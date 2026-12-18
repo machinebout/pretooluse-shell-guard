@@ -148,7 +148,7 @@ Claude Code documentation points to its sandbox. Expect an occasional false bloc
 
 - For teams: [Claude Code Team Guardrails](https://machinebout.github.io/claude-code-team-guardrails/) adds three
   more hooks (secret files, protected paths, an audit log), settings presets for six stacks, managed settings
-  templates, a CI workflow, review checklists and a policy template (US$19).
+  templates, a CI workflow, review checklists, a policy template and a managed policy for mods with a tested policy mod (US$19).
 - [claude-setup-lint](https://github.com/machinebout/claude-setup-lint): checks `.mcp.json`, permission rules,
   subagent and skill files from the command line, in CI, or as an MCP server. Free, MIT.
 - [Free hooks generator](https://machinebout.github.io/claude-code-hooks/) and
