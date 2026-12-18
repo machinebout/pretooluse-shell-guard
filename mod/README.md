@@ -80,4 +80,12 @@ If the guard itself throws or times out, the command is refused (the hook has a 
 A guardrail against an agent's mistakes, not a sandbox. It reads command text: a script that deletes files from
 inside (`python cleanup.py`, `make clean`) is not seen.
 
+## More
+
+- For teams: [Claude Code Team Guardrails](https://machinebout.github.io/claude-code-team-guardrails/) adds three
+  more hooks (secret files, protected paths, an audit log), settings presets for six stacks, managed settings
+  templates, a CI workflow, review checklists and a policy template (US$19).
+- [Command guard tester](https://machinebout.github.io/claude-code-command-guard-tester/): paste commands in your
+  browser and see which rule would stop each one.
+
 MIT licence. Made by Machine Bout. An independent tool, not affiliated with or endorsed by Anthropic.
