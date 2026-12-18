@@ -35,7 +35,7 @@ That line works in one step on Claude Code 2.1.275 or later. On earlier versions
 ```
 
 The plugin runs the same script with the built-in defaults. The plugin folder and the marketplace file pass
-`claude plugin validate --strict`; the plugin has not been run inside a live session. To change rules or the
+`claude plugin validate --strict`, and the plugin was run in a live session (see "What was tested"). To change rules or the
 protected branches, use the copy install below (a plugin's folder is replaced on every update).
 
 ## Install by copying
@@ -110,8 +110,11 @@ answers `allow`.
 - `node hooks/test/run-tests.mjs`: 155 checks, all passing, on Windows 10 with Node.js 24. 148 commands checked
   against the rules, including the wrapped and prefixed forms above, and 7 runs of the script as a real process
   fed the JSON Claude Code sends on stdin.
-- Not run inside a live Claude Code session: input and output follow the hooks documentation as read on
-  18 December 2026, and step 4 of the install is your check.
+- Run inside a live Claude Code session on 18 December 2026: Claude Code 2.1.337 on Windows 10, headless
+  (`claude -p`), with the plugin folder loaded through `--plugin-dir`. `echo guard-live-test` ran;
+  `git push --force origin main` was refused before it ran and the model received the rule's message. One deny
+  rule was exercised that way, not all of them, and the `/plugin` install lines were not run in that test, so
+  step 4 of the install is still your check.
 - A bare `git push` on a protected branch is detected by asking git for the current branch. That lookup was tested
   with the branch name supplied, not against a real git installation.
 - Not run on macOS or Linux. The script uses only Node's standard library; run the test file once on your machine.

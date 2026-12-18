@@ -35,8 +35,12 @@ every update, so a config file edited there would be lost.
 ## Tested
 
 The script passes the repository's 155 checks (`node hooks/test/run-tests.mjs`) on Windows 10 with Node.js 24,
-and this plugin folder and the marketplace file pass `claude plugin validate --strict`. The plugin has not been
-run inside a live Claude Code session: after installing, ask Claude to run `git push --force` and expect the
-block message.
+and this plugin folder and the marketplace file pass `claude plugin validate --strict`.
+
+Run in a live session on 18 December 2026: Claude Code 2.1.337 on Windows 10, headless (`claude -p`), with this
+folder loaded through `--plugin-dir`. `echo guard-live-test` ran; `git push --force origin main` was refused before
+it ran, and the model received the rule's message ("Blocked by guard-shell (git-force-push): force push ..."). The
+two `/plugin` install lines above were not run in that test. To repeat the check after installing, ask Claude to
+run `git push --force` and expect the block message.
 
 MIT licence. Made by Machine Bout. Not affiliated with or endorsed by Anthropic.
