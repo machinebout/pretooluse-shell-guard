@@ -43,4 +43,6 @@ it ran, and the model received the rule's message ("Blocked by guard-shell (git-
 two `/plugin` install lines above were not run in that test. To repeat the check after installing, ask Claude to
 run `git push --force` and expect the block message.
 
+Want the whole setup reviewed for you? The [Claude Code Setup Audit](https://machinebout.github.io/claude-code-setup-audit/) returns a pull request with the config corrected, permission rules, a guard hook and a report of every finding (US$49 per repository).
+
 MIT licence. Made by Machine Bout. Not affiliated with or endorsed by Anthropic.
