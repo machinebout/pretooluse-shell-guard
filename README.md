@@ -21,7 +21,24 @@ backticks, subshells and git's global options (`-C`, `-c`).
 [command guard tester](https://machinebout.github.io/claude-code-command-guard-tester/) runs the same code in
 your browser. Paste commands, see what would be denied.
 
-## Install
+## Install as a plugin
+
+```
+/plugin install shell-guard --marketplace machinebout/pretooluse-shell-guard
+```
+
+That line works in one step on Claude Code 2.1.275 or later. On earlier versions:
+
+```
+/plugin marketplace add machinebout/pretooluse-shell-guard
+/plugin install shell-guard@machinebout-guard
+```
+
+The plugin runs the same script with the built-in defaults. The plugin folder and the marketplace file pass
+`claude plugin validate --strict`; the plugin has not been run inside a live session. To change rules or the
+protected branches, use the copy install below (a plugin's folder is replaced on every update).
+
+## Install by copying
 
 1. Copy the `hooks/` folder of this repository to `.claude/hooks/` in your project.
 2. Add the hook to `.claude/settings.json` (merge it with what is there; settings files are strict JSON):

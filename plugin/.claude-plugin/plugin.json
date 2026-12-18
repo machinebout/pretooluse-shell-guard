@@ -1,0 +1,20 @@
+{
+  "name": "shell-guard",
+  "displayName": "Shell Guard",
+  "version": "1.0.0",
+  "description": "Denies or asks before dangerous shell commands (recursive deletes of root or home, force pushes, destructive SQL, a download piped into a shell and more), including the forms permission rules do not match: /bin/rm, bash -c, git -C.",
+  "author": {
+    "name": "Machine Bout",
+    "url": "https://machinebout.github.io/"
+  },
+  "homepage": "https://github.com/machinebout/pretooluse-shell-guard",
+  "repository": "https://github.com/machinebout/pretooluse-shell-guard",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "pretooluse",
+    "guardrails",
+    "security",
+    "shell"
+  ]
+}

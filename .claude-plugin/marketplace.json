@@ -1,0 +1,14 @@
+{
+  "name": "machinebout-guard",
+  "description": "Guard hooks for Claude Code",
+  "owner": {
+    "name": "Machine Bout"
+  },
+  "plugins": [
+    {
+      "name": "shell-guard",
+      "source": "./plugin",
+      "description": "Denies or asks before dangerous shell commands (recursive deletes of root or home, force pushes, destructive SQL, a download piped into a shell and more), including the forms permission rules do not match: /bin/rm, bash -c, git -C."
+    }
+  ]
+}
